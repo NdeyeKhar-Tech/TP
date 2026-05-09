@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Galerie</title>
+  <!--<style>
+        body {
+            background-color: lightblue;
+        }
+    </style>-->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1 style="color:green">Ma galerie</h1>
+ 
+  <!-- Image avec texte alternatif descriptif -->
+  <img id="photo1"  src="paysage.jpg" alt="Lever de soleil sur les montagnes enneigées" width="400">
+ 
+  <!-- Image transformée en lien vers un site externe -->
+  <a href="https://www.nasa.gov" target="_blank">
+    <img src="espace.jpg" alt="Galaxie lointaine — cliquer pour visiter la NASA" width="400" title="acceder au site">
+  </a>
+ 
+  <!-- Troisième image -->
+  <img src="portrait.jpeg" alt="Portrait en noir et blanc" width="300">
+
+  <!-- Exercice pratique question 14-->
+  <table border="1">
+  <caption>Mon emploi du temps — Semaine type</caption>
+  <tr>
+    <th>Horaires</th>
+    <th>Lundi</th>
+    <th>Mardi</th>
+    <th>Mercredi</th>
+    <th>Jeudi</th>
+    <th>Vendredi</th>
+  </tr>
+  <tr>
+    <th>08h-10h</th>
+    <td>HTML</td>
+    <td>CSS</td>
+    <td>JavaScript</td>
+    <td>PHP</td>
+    <td>Projet</td>
+  </tr>
+  <tr>
+    <th>12h-14h</th>
+    <td colspan="5">Pause déjeuner</td>
+  </tr>
+  <tr>
+    <th>14h-16h</th>
+    <td>Base de données</td>
+    <td>HTML</td>
+    <td>CSS</td>
+    <td>JavaScript</td>
+    <td>Bilan</td>
+  </tr>
+</table>
+
+<!--Exercice pratique question 27-->
+<h1>Formulaire d'inscription</h1>
+ 
+<form action="traitement.php" method="post" enctype="multipart/form-data">
+ 
+  <fieldset>
+    <legend>Informations personnelles</legend>
+ 
+    <p>Civilité :<br>
+      <input type="radio" name="civilite" id="mr" value="M" checked>
+      <label for="mr">M.</label>
+      <input type="radio" name="civilite" id="mme" value="Mme">
+      <label for="mme">Mme</label>
+      <input type="radio" name="civilite" id="autre" value="Autre">
+      <label for="autre">Autre</label>
+    </p>
+ 
+    <p>
+      <label for="nom">Nom :</label><br>
+      <input type="text" id="nom" name="nom" required>
+    </p>
+ 
+    <p>
+      <label for="prenom">Prénom :</label><br>
+      <input type="text" id="prenom" name="prenom" required>
+    </p>
+ 
+    <p>
+      <label for="email">Email :</label><br>
+      <input type="email" id="email" name="email" required>
+    </p>
+ 
+    <p>
+      <label for="mdp">Mot de passe :</label><br>
+      <input type="password" id="mdp" name="mdp" required>
+    </p>
+ 
+  </fieldset>
+ 
+  <fieldset>
+    <legend>Préférences</legend>
+ 
+    <p>
+      <label for="pays">Pays de résidence :</label><br>
+      <select id="pays" name="pays">
+        <option value="sn">Sénégal</option>
+        <option value="fr">France</option>
+        <option value="ci">Côte d'Ivoire</option>
+        <option value="ma">Maroc</option>
+        <option value="ca">Canada</option>
+      </select>
+    </p>
+ 
+    <p>Centres d'intérêt :<br>
+      <input type="checkbox" id="dev" name="interets" value="dev">
+      <label for="dev">Développement web</label><br>
+      <input type="checkbox" id="design" name="interets" value="design">
+      <label for="design">Design graphique</label><br>
+      <input type="checkbox" id="ia" name="interets" value="ia">
+      <label for="ia">Intelligence artificielle</label>
+    </p>
+ 
+    <p>
+      <label for="commentaire">Commentaire :</label><br>
+      <textarea id="commentaire" name="commentaire" rows="5" cols="40"
+        placeholder="Dites-nous en plus sur vous..."></textarea>
+    </p>
+ 
+  </fieldset>
+ 
+  <p><button type="submit">S'inscrire</button></p>
+ 
+</form>
+ 
+</body>
+</html>
